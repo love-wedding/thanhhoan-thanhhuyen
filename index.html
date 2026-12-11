@@ -16,8 +16,8 @@
                         a.head.appendChild(j);
                     } var cw = document.documentElement.clientWidth || window.innerWidth; if (cw > 0 && cw <=
                         767) {
-                            var h = cw / 420; j.setAttribute("content", "width=420,user-scalable=no,initial-scale=" + h
-                                + ",minimum-scale=" + h + ",maximum-scale=" + h);
+                var h = cw / 420; j.setAttribute("content", "width=420,user-scalable=no,initial-scale=" + h
+                    + ",minimum-scale=" + h + ",maximum-scale=" + h);
             } else {
                 j.setAttribute("content", "width=device-width, initial-scale=1.0");
             }
@@ -765,6 +765,11 @@
             background-image: url("https://w.ladicdn.com/s750x1000/6322a62f2dad980013bb5005/thiep-thanh-dat-element_0033_1-20251010160355-v6bgi.png");
         }
 
+        #IMAGE9,
+        #IMAGE2 {
+            z-index: 1;
+        }
+
         #IMAGE4,
         #IMAGE4>.ladi-image>.ladi-image-background {
             width: 285.2px;
@@ -774,6 +779,15 @@
         #IMAGE4 {
             top: 235.077px;
             left: 67.4px;
+            z-index: 2;
+        }
+
+        #GROUP1,
+        #IMAGE5,
+        #IMAGE6,
+        #IMAGE7,
+        #HEADLINE3 {
+            z-index: 3;
         }
 
         #IMAGE4>.ladi-image>.ladi-image-background {
@@ -1015,7 +1029,8 @@
                 </div>
                 <div id="IMAGE4" class='ladi-element'>
                     <div class='ladi-image'>
-                        <div class="ladi-image-background"></div>
+                        <img src="https://w.ladicdn.com/s600x550/6322a62f2dad980013bb5005/thiep-thanh-dat-element_0031_3-20251010171938-1el86.png"
+                            alt="" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;">
                     </div>
                 </div>
                 <div id="GROUP1" class='ladi-element'>
