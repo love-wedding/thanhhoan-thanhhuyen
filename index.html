@@ -8,8 +8,25 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta http-equiv="Expires" content="-1">
     <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1.0">
-    <script
-        type='text/javascript'>window.ladi_viewport = function () { var a = document; if (typeof window.ladi_is_desktop == "undefined" || window.ladi_is_desktop == undefined) { window.ladi_is_desktop = false; } var j = a.getElementById("viewport"); if (!j) { j = a.createElement("meta"); j.id = "viewport"; j.name = "viewport"; a.head.appendChild(j); } j.setAttribute("content", "width=device-width, initial-scale=1.0"); }; window.ladi_update_scale = function () { var w = document.querySelector(".ladi-wraper"); if (!w) return; var vw = document.documentElement.clientWidth || window.innerWidth; if (vw > 0 && vw <= 480) { var s = vw / 420; if ("zoom" in w.style) { w.style.zoom = s; w.style.transform = ""; w.style.transformOrigin = ""; w.style.marginBottom = ""; } else { w.style.transform = "scale(" + s + ")"; w.style.transformOrigin = "top left"; w.style.marginBottom = (-w.offsetHeight * (1 - s)) + "px"; } } else { w.style.zoom = ""; w.style.transform = ""; w.style.transformOrigin = ""; w.style.marginBottom = ""; } }; window.ladi_viewport(); window.addEventListener("DOMContentLoaded", window.ladi_update_scale); window.addEventListener("resize", window.ladi_update_scale); window.ladi_fbq_data = []; window.ladi_fbq = function () { window.ladi_fbq_data.push(arguments); }; window.ladi_ttq_data = []; window.ladi_ttq = function () { window.ladi_ttq_data.push(arguments); };</script>
+    <script type='text/javascript'>window.ladi_viewport = function () {
+            var a = document; if (typeof window.ladi_is_desktop ==
+                "undefined" || window.ladi_is_desktop == undefined) { window.ladi_is_desktop = false; } var j =
+                    a.getElementById("viewport"); if (!j) {
+                        j = a.createElement("meta"); j.id = "viewport"; j.name = "viewport";
+                        a.head.appendChild(j);
+                    } var cw = document.documentElement.clientWidth || window.innerWidth; if (cw > 0 && cw <=
+                        767) {
+                            var h = cw / 420; j.setAttribute("content", "width=420,user-scalable=no,initial-scale=" + h
+                                + ",minimum-scale=" + h + ",maximum-scale=" + h);
+            } else {
+                j.setAttribute("content", "width=device-width, initial-scale=1.0");
+            }
+        }; window.ladi_viewport();
+        window.addEventListener("resize", window.ladi_viewport); window.ladi_fbq_data = []; window.ladi_fbq = function () {
+            window.ladi_fbq_data.push(arguments);
+        }; window.ladi_ttq_data = []; window.ladi_ttq = function () {
+            window.ladi_ttq_data.push(arguments);
+        };</script>
 
     <meta name="description"
         content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Thành Hoan &amp; Thanh Huyền" />
@@ -669,9 +686,14 @@
 
         /* MOBILE RESPONSIVE */
         @media (max-width: 767px) {
+
             html,
             body {
                 overflow-x: hidden;
+            }
+
+            #IMAGE4>.ladi-image {
+                overflow: visible;
             }
 
             #GROUP1,

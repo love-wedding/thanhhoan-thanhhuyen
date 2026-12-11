@@ -12,25 +12,25 @@
     <meta name='viewport' content='width=device-width, initial-scale=1' />
     <script
         type='text/javascript'>window.ladi_viewport = function (b) { var a = document; b = b ? b : 'innerWidth'; var c = window[b]; var d = true; if (typeof window.ladi_is_desktop == "undefined" || window.ladi_is_desktop == undefined) { window.ladi_is_desktop = !d; } var e = 960; var f = 420; var g = ''; if (!d) { g = "width=" + e + ",user-scalable=no,initial-scale=1.0"; } else { var h = 1; var i = f; if (i != c) { h = c / i; } g = "width=" + i + ",user-scalable=no,initial-scale=" + h + ",minimum-scale=" + h + ",maximum-scale=" + h; } var j = a.getElementById("viewport"); if (!j) { j = a.createElement("meta"); j.id = "viewport"; j.name = "viewport"; a.head.appendChild(j); } j.setAttribute("content", g); }; window.ladi_viewport(); window.ladi_fbq_data = []; window.ladi_fbq = function () { window.ladi_fbq_data.push(arguments); }; window.ladi_ttq_data = []; window.ladi_ttq = function () { window.ladi_ttq_data.push(arguments); };</script>
-    
 
-     <meta name="description"
-    content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Thành Hoan &amp; Thanh Huyền" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Thiệp cưới Thành Hoan - Thanh Huyền" />
-  <meta property="og:description"
-    content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Thành Hoan &amp; Thanh Huyền" />
-  <meta property="og:image" content="https://love-wedding.github.io/thanhhoan-thanhhuyen/wedding/images/cd_cr.jpg" />
-  <meta property="og:image:secure_url"
-    content="https://love-wedding.github.io/thanhhoan-thanhhuyen/wedding/images/cd_cr.jpg" />
-  <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:alt" content="Thiệp cưới Thành Hoan - Thanh Huyền" />
 
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Thiệp cưới Thành Hoan - Thanh Huyền" />
-  <meta name="twitter:description"
-    content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Thành Hoan &amp; Thanh Huyền" />
-  <meta name="twitter:image" content="https://love-wedding.github.io/thanhhoan-thanhhuyen/wedding/images/cd_cr.jpg" />
+    <meta name="description"
+        content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Thành Hoan &amp; Thanh Huyền" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Thiệp cưới Thành Hoan - Thanh Huyền" />
+    <meta property="og:description"
+        content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Thành Hoan &amp; Thanh Huyền" />
+    <meta property="og:image" content="https://love-wedding.github.io/thanhhoan-thanhhuyen/wedding/images/cd_cr.jpg" />
+    <meta property="og:image:secure_url"
+        content="https://love-wedding.github.io/thanhhoan-thanhhuyen/wedding/images/cd_cr.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Thiệp cưới Thành Hoan - Thanh Huyền" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Thiệp cưới Thành Hoan - Thanh Huyền" />
+    <meta name="twitter:description"
+        content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Thành Hoan &amp; Thanh Huyền" />
+    <meta name="twitter:image" content="https://love-wedding.github.io/thanhhoan-thanhhuyen/wedding/images/cd_cr.jpg" />
 
 
 
@@ -4034,6 +4034,7 @@
             letter-spacing: 1px;
             cursor: pointer;
         }
+
         #GIFT_MODAL {
             position: fixed;
             inset: 0;
@@ -4044,7 +4045,11 @@
             padding: 20px;
             background: rgba(0, 0, 0, .62);
         }
-        #GIFT_MODAL.is-open { display: flex; }
+
+        #GIFT_MODAL.is-open {
+            display: flex;
+        }
+
         #GIFT_MODAL .gift-card {
             position: relative;
             width: min(100%, 380px);
@@ -4056,8 +4061,9 @@
             background: #fff;
             color: rgb(82, 97, 62);
             text-align: center;
-            box-shadow: 0 16px 48px rgba(0,0,0,.25);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, .25);
         }
+
         #GIFT_MODAL .gift-close {
             position: absolute;
             top: 8px;
@@ -4069,8 +4075,13 @@
             line-height: 1;
             cursor: pointer;
         }
-        #GIFT_MODAL h2 { margin: 4px 0 16px; font-size: 24px; }
-                #GIFT_MODAL .gift-qr-crop {
+
+        #GIFT_MODAL h2 {
+            margin: 4px 0 16px;
+            font-size: 24px;
+        }
+
+        #GIFT_MODAL .gift-qr-crop {
             position: relative;
             width: 260px;
             height: 260px;
@@ -4080,6 +4091,7 @@
             border-radius: 8px;
             background: #fff;
         }
+
         #GIFT_MODAL .gift-qr-crop img {
             position: absolute;
             top: -219px;
@@ -4089,10 +4101,18 @@
             height: auto;
             margin: 0;
         }
-        #GIFT_MODAL p { margin: 6px 0; line-height: 1.5; }
-        @media (max-width: 767px) {
-            #GIFT_BUTTON { top: 365px; }
+
+        #GIFT_MODAL p {
+            margin: 6px 0;
+            line-height: 1.5;
         }
+
+        @media (max-width: 767px) {
+            #GIFT_BUTTON {
+                top: 365px;
+            }
+        }
+
         #SECTION_POPUP {
             height: 0px;
         }
@@ -4107,26 +4127,85 @@
             margin-right: 0px;
         }
 
-        #GALLERY1 .ladi-gallery-view-item[data-index="0"] { background-image: url("./images/KAI03680.jpg"); }
-        #GALLERY1 .ladi-gallery-control-item[data-index="0"] { background-image: url("./images/KAI03680.jpg"); }
-        #GALLERY1 .ladi-gallery-view-item[data-index="1"] { background-image: url("./images/KAI03630a.jpg"); }
-        #GALLERY1 .ladi-gallery-control-item[data-index="1"] { background-image: url("./images/KAI03630a.jpg"); }
-        #GALLERY1 .ladi-gallery-view-item[data-index="2"] { background-image: url("./images/KAI03611a.jpg"); }
-        #GALLERY1 .ladi-gallery-control-item[data-index="2"] { background-image: url("./images/KAI03611a.jpg"); }
-        #GALLERY1 .ladi-gallery-view-item[data-index="3"] { background-image: url("./images/KAI03515.jpg"); }
-        #GALLERY1 .ladi-gallery-control-item[data-index="3"] { background-image: url("./images/KAI03515.jpg"); }
-        #GALLERY1 .ladi-gallery-view-item[data-index="4"] { background-image: url("./images/KAI03483.jpg"); }
-        #GALLERY1 .ladi-gallery-control-item[data-index="4"] { background-image: url("./images/KAI03483.jpg"); }
-        #GALLERY1 .ladi-gallery-view-item[data-index="5"] { background-image: url("./images/KAI03459.jpg"); }
-        #GALLERY1 .ladi-gallery-control-item[data-index="5"] { background-image: url("./images/KAI03459.jpg"); }
-        #GALLERY1 .ladi-gallery-view-item[data-index="6"] { background-image: url("./images/KAI03457.jpg"); }
-        #GALLERY1 .ladi-gallery-control-item[data-index="6"] { background-image: url("./images/KAI03457.jpg"); }
-        #GALLERY1 .ladi-gallery-view-item[data-index="7"] { background-image: url("./images/KAI03318.jpg"); }
-        #GALLERY1 .ladi-gallery-control-item[data-index="7"] { background-image: url("./images/KAI03318.jpg"); }
-        #GALLERY1 .ladi-gallery-view-item[data-index="8"] { background-image: url("./images/Apong KAI03490.jpg"); }
-        #GALLERY1 .ladi-gallery-control-item[data-index="8"] { background-image: url("./images/Apong KAI03490.jpg"); }
-        #GALLERY1 .ladi-gallery-view-item[data-index="9"] { background-image: url("./images/Apong KAI03460.jpg"); }
-        #GALLERY1 .ladi-gallery-control-item[data-index="9"] { background-image: url("./images/Apong KAI03460.jpg"); }
+        #GALLERY1 .ladi-gallery-view-item[data-index="0"] {
+            background-image: url("./images/KAI03680.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-control-item[data-index="0"] {
+            background-image: url("./images/KAI03680.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-view-item[data-index="1"] {
+            background-image: url("./images/KAI03630a.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-control-item[data-index="1"] {
+            background-image: url("./images/KAI03630a.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-view-item[data-index="2"] {
+            background-image: url("./images/KAI03611a.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-control-item[data-index="2"] {
+            background-image: url("./images/KAI03611a.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-view-item[data-index="3"] {
+            background-image: url("./images/KAI03515.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-control-item[data-index="3"] {
+            background-image: url("./images/KAI03515.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-view-item[data-index="4"] {
+            background-image: url("./images/KAI03483.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-control-item[data-index="4"] {
+            background-image: url("./images/KAI03483.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-view-item[data-index="5"] {
+            background-image: url("./images/KAI03459.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-control-item[data-index="5"] {
+            background-image: url("./images/KAI03459.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-view-item[data-index="6"] {
+            background-image: url("./images/KAI03457.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-control-item[data-index="6"] {
+            background-image: url("./images/KAI03457.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-view-item[data-index="7"] {
+            background-image: url("./images/KAI03318.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-control-item[data-index="7"] {
+            background-image: url("./images/KAI03318.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-view-item[data-index="8"] {
+            background-image: url("./images/Apong KAI03490.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-control-item[data-index="8"] {
+            background-image: url("./images/Apong KAI03490.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-view-item[data-index="9"] {
+            background-image: url("./images/Apong KAI03460.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery-control-item[data-index="9"] {
+            background-image: url("./images/Apong KAI03460.jpg");
+        }
 
         #SECTION11 {
             height: 625.7px;
@@ -4961,7 +5040,7 @@
                                             </div>
                                         </div>
                                         <div id="HEADLINE4" class='ladi-element'>
-                                            <p class='ladi-headline'>29.10.2025<br></p>
+                                            <p class='ladi-headline'>29.12.2026<br></p>
                                         </div>
                                     </div>
                                 </div>
@@ -5034,7 +5113,8 @@
                                     <p class='ladi-headline ladi-transition'>nhà trai<br></p>
                                 </div>
                                 <div id="HEADLINE7" class='ladi-element'>
-                                    <p class='ladi-headline ladi-transition'>Ông. Lã Duy Ngân<br>Bà. Lường Thị Hương<br></p>
+                                    <p class='ladi-headline ladi-transition'>Ông. Lã Duy Ngân<br>Bà. Lường Thị Hương<br>
+                                    </p>
                                 </div>
                             </div>
                         </div>
@@ -5044,7 +5124,8 @@
                                     <p class='ladi-headline ladi-transition'>nhà gái<br></p>
                                 </div>
                                 <div id="HEADLINE9" class='ladi-element'>
-                                    <p class='ladi-headline ladi-transition'>Ông. Nguyễn Trí<br>Bà. Nguyễn Thị Thanh<br></p>
+                                    <p class='ladi-headline ladi-transition'>Ông. Nguyễn Trí<br>Bà. Nguyễn Thị Thanh<br>
+                                    </p>
                                 </div>
                             </div>
                         </div>
@@ -5266,135 +5347,136 @@
                 <div id="BOX11" class='ladi-element'>
                     <div class='ladi-box ladi-transition'></div>
                 </div>
-                
-<div id="GROUP49" class="ladi-element calendar-dec-2026">
-    <div class="ladi-group">
 
-        <div class="calendar-title">December</div>
+                <div id="GROUP49" class="ladi-element calendar-dec-2026">
+                    <div class="ladi-group">
 
-        <div class="calendar-grid">
-            <div class="calendar-weekday">MON</div>
-            <div class="calendar-weekday">TUE</div>
-            <div class="calendar-weekday">WED</div>
-            <div class="calendar-weekday">THU</div>
-            <div class="calendar-weekday">FRI</div>
-            <div class="calendar-weekday">SAT</div>
-            <div class="calendar-weekday">SUN</div>
+                        <div class="calendar-title">December</div>
 
-            <div class="calendar-empty"></div>
+                        <div class="calendar-grid">
+                            <div class="calendar-weekday">MON</div>
+                            <div class="calendar-weekday">TUE</div>
+                            <div class="calendar-weekday">WED</div>
+                            <div class="calendar-weekday">THU</div>
+                            <div class="calendar-weekday">FRI</div>
+                            <div class="calendar-weekday">SAT</div>
+                            <div class="calendar-weekday">SUN</div>
 
-            <div class="calendar-day">1</div>
-            <div class="calendar-day">2</div>
-            <div class="calendar-day">3</div>
-            <div class="calendar-day">4</div>
-            <div class="calendar-day">5</div>
-            <div class="calendar-day">6</div>
+                            <div class="calendar-empty"></div>
 
-            <div class="calendar-day">7</div>
-            <div class="calendar-day">8</div>
-            <div class="calendar-day">9</div>
-            <div class="calendar-day">10</div>
-            <div class="calendar-day">11</div>
-            <div class="calendar-day">12</div>
-            <div class="calendar-day">13</div>
+                            <div class="calendar-day">1</div>
+                            <div class="calendar-day">2</div>
+                            <div class="calendar-day">3</div>
+                            <div class="calendar-day">4</div>
+                            <div class="calendar-day">5</div>
+                            <div class="calendar-day">6</div>
 
-            <div class="calendar-day">14</div>
-            <div class="calendar-day">15</div>
-            <div class="calendar-day">16</div>
-            <div class="calendar-day">17</div>
-            <div class="calendar-day">18</div>
-            <div class="calendar-day">19</div>
-            <div class="calendar-day">20</div>
+                            <div class="calendar-day">7</div>
+                            <div class="calendar-day">8</div>
+                            <div class="calendar-day">9</div>
+                            <div class="calendar-day">10</div>
+                            <div class="calendar-day">11</div>
+                            <div class="calendar-day">12</div>
+                            <div class="calendar-day">13</div>
 
-            <div class="calendar-day">21</div>
-            <div class="calendar-day">22</div>
-            <div class="calendar-day">23</div>
-            <div class="calendar-day">24</div>
-            <div class="calendar-day">25</div>
-            <div class="calendar-day">26</div>
-            <div class="calendar-day">27</div>
+                            <div class="calendar-day">14</div>
+                            <div class="calendar-day">15</div>
+                            <div class="calendar-day">16</div>
+                            <div class="calendar-day">17</div>
+                            <div class="calendar-day">18</div>
+                            <div class="calendar-day">19</div>
+                            <div class="calendar-day">20</div>
 
-            <div class="calendar-day">28</div>
-            <div class="calendar-day calendar-day-29">
-                29
-                <span class="calendar-heart"></span>
-            </div>
-            <div class="calendar-day">30</div>
-            <div class="calendar-day">31</div>
-        </div>
+                            <div class="calendar-day">21</div>
+                            <div class="calendar-day">22</div>
+                            <div class="calendar-day">23</div>
+                            <div class="calendar-day">24</div>
+                            <div class="calendar-day">25</div>
+                            <div class="calendar-day">26</div>
+                            <div class="calendar-day">27</div>
 
-    </div>
-</div>
-<style>
+                            <div class="calendar-day">28</div>
+                            <div class="calendar-day calendar-day-29">
+                                29
+                                <span class="calendar-heart"></span>
+                            </div>
+                            <div class="calendar-day">30</div>
+                            <div class="calendar-day">31</div>
+                        </div>
 
-#GROUP49.calendar-dec-2026 {
-    width: 369px;
-    height: 293px;
-    position: absolute;
-}
-
-
-#GROUP49 .calendar-title {
-    font-family: QkVZTEUEVSRkVDVElPTiSRUdVTEFSLlRURg !important;
-    font-size: 40.51px;
-    font-weight: normal;
-    line-height: 1.6;
-    color: rgb(255, 255, 255);
-    text-align: center;
-    margin-bottom: 12px;
-}
+                    </div>
+                </div>
+                <style>
+                    #GROUP49.calendar-dec-2026 {
+                        width: 369px;
+                        height: 293px;
+                        position: absolute;
+                    }
 
 
-#GROUP49 .calendar-grid {
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    grid-auto-rows: 37px;
-    width: 100%;
-    text-align: center;
-}
+                    #GROUP49 .calendar-title {
+                        font-family: QkVZTEUEVSRkVDVElPTiSRUdVTEFSLlRURg !important;
+                        font-size: 40.51px;
+                        font-weight: normal;
+                        line-height: 1.6;
+                        color: rgb(255, 255, 255);
+                        text-align: center;
+                        margin-bottom: 12px;
+                    }
 
-#GROUP49 .calendar-weekday {
-    font-size: 14px;
-    color: #fff;
-    text-transform: uppercase;
-    font-weight: normal;
-    padding-top: 5px;
-}
 
-#GROUP49 .calendar-day {
-    position: relative;
-    font-size: 13px;
-    color: #fff;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
+                    #GROUP49 .calendar-grid {
+                        display: grid;
+                        grid-template-columns: repeat(7, 1fr);
+                        grid-auto-rows: 37px;
+                        width: 100%;
+                        text-align: center;
+                    }
 
-#GROUP49 .calendar-heart {
-    position: absolute;
-    width: 40px;
-    height: 34px;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
-    background-image: url("https://w.ladicdn.com/s350x350/6322a62f2dad980013bb5005/thiep-thanh-dat-element_0008_26-20251010165345-3-wxc.png");
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-    animation: calendarHeartPulse 1s infinite;
-    pointer-events: none;
-}
+                    #GROUP49 .calendar-weekday {
+                        font-size: 14px;
+                        color: #fff;
+                        text-transform: uppercase;
+                        font-weight: normal;
+                        padding-top: 5px;
+                    }
 
-@keyframes calendarHeartPulse {
-    0%, 100% {
-        transform: translate(-50%, -50%) scale(1);
-    }
-    50% {
-        transform: translate(-50%, -50%) scale(1.15);
-    }
-}
+                    #GROUP49 .calendar-day {
+                        position: relative;
+                        font-size: 13px;
+                        color: #fff;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                    }
 
-</style>
+                    #GROUP49 .calendar-heart {
+                        position: absolute;
+                        width: 40px;
+                        height: 34px;
+                        left: 50%;
+                        top: 50%;
+                        transform: translate(-50%, -50%);
+                        background-image: url("https://w.ladicdn.com/s350x350/6322a62f2dad980013bb5005/thiep-thanh-dat-element_0008_26-20251010165345-3-wxc.png");
+                        background-size: contain;
+                        background-position: center;
+                        background-repeat: no-repeat;
+                        animation: calendarHeartPulse 1s infinite;
+                        pointer-events: none;
+                    }
+
+                    @keyframes calendarHeartPulse {
+
+                        0%,
+                        100% {
+                            transform: translate(-50%, -50%) scale(1);
+                        }
+
+                        50% {
+                            transform: translate(-50%, -50%) scale(1.15);
+                        }
+                    }
+                </style>
             </div>
         </div>
         <div id="SECTION8" class='ladi-section'>
@@ -5731,16 +5813,16 @@
             </div>
         </div>
     </div>
-        <div id="GIFT_MODAL" role="dialog" aria-modal="true" aria-labelledby="GIFT_MODAL_TITLE">
-            <div class="gift-card">
-                <button class="gift-close" type="button" aria-label="Close">&times;</button>
-                <h2 id="GIFT_MODAL_TITLE">M&#7915;ng c&#432;&#7899;i</h2>
-                <div class="gift-qr-crop"><img src="./images/qr.jpg" alt="M&#227; QR m&#7915;ng c&#432;&#7899;i"></div>
-                <p><strong>Ch&#250; r&#7875;: L&#234; Quang H&#432;ng</strong></p>
-                <p>Ng&#226;n h&#224;ng: HD Bank</p>
-                <p>S&#7889; t&#224;i kho&#7843;n: 010704070064676</p>
-            </div>
+    <div id="GIFT_MODAL" role="dialog" aria-modal="true" aria-labelledby="GIFT_MODAL_TITLE">
+        <div class="gift-card">
+            <button class="gift-close" type="button" aria-label="Close">&times;</button>
+            <h2 id="GIFT_MODAL_TITLE">M&#7915;ng c&#432;&#7899;i</h2>
+            <div class="gift-qr-crop"><img src="./images/qr.jpg" alt="M&#227; QR m&#7915;ng c&#432;&#7899;i"></div>
+            <p><strong>Ch&#250; r&#7875;: L&#234; Quang H&#432;ng</strong></p>
+            <p>Ng&#226;n h&#224;ng: HD Bank</p>
+            <p>S&#7889; t&#224;i kho&#7843;n: 010704070064676</p>
         </div>
+    </div>
     <div id="backdrop-popup" class="backdrop-popup"></div>
     <script>
         (function () {
@@ -5999,24 +6081,24 @@
             }
         }
     </style>
-              <script>
-    (function () {
-        const open = XMLHttpRequest.prototype.open;
-        const send = XMLHttpRequest.prototype.send;
+    <script>
+        (function () {
+            const open = XMLHttpRequest.prototype.open;
+            const send = XMLHttpRequest.prototype.send;
 
-        XMLHttpRequest.prototype.open = function (method, url, ...rest) {
-            this._url = url;
-            return open.call(this, method, url, ...rest);
-        };
+            XMLHttpRequest.prototype.open = function (method, url, ...rest) {
+                this._url = url;
+                return open.call(this, method, url, ...rest);
+            };
 
-        XMLHttpRequest.prototype.send = function (body) {
-            if (this._url && this._url.includes("sendform")) {
-                console.warn("🚫 BLOCK SENDFORM:", this._url);
-                return; // ❌ không gửi
-            }
-            return send.call(this, body);
-        };
-    })();
+            XMLHttpRequest.prototype.send = function (body) {
+                if (this._url && this._url.includes("sendform")) {
+                    console.warn("🚫 BLOCK SENDFORM:", this._url);
+                    return; // ❌ không gửi
+                }
+                return send.call(this, body);
+            };
+        })();
     </script>
 
     <!-- <script>
@@ -6046,110 +6128,110 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
- <script>
-document.addEventListener("DOMContentLoaded", function () {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
 
-    const form = document.querySelector("#FORM2 form");
-    const btnText = document.querySelector("#BUTTON_TEXT2 .ladi-headline");
+            const form = document.querySelector("#FORM2 form");
+            const btnText = document.querySelector("#BUTTON_TEXT2 .ladi-headline");
 
-    const FIX_TEXT = "Gửi Lời Nhắn & Xác Nhận";
-    const scriptURL = "https://script.google.com/macros/s/AKfycbw7lhOJWembt2H7j7iPdhnPE_lJj1YNWJGpu_pHj9jKuJPBJDuEZQSsRRTbIWqaekn2/exec"; // URL API của bạn
+            const FIX_TEXT = "Gửi Lời Nhắn & Xác Nhận";
+            const scriptURL = "https://script.google.com/macros/s/AKfycbw7lhOJWembt2H7j7iPdhnPE_lJj1YNWJGpu_pHj9jKuJPBJDuEZQSsRRTbIWqaekn2/exec"; // URL API của bạn
 
-    if (!form) return;
+            if (!form) return;
 
-    /* =========================
-       1️⃣ GIỮ NGUYÊN TEXT BUTTON
-    ========================= */
-    if (btnText) {
-        btnText.textContent = FIX_TEXT;
-
-        const observer = new MutationObserver(() => {
-            if (btnText.textContent.trim() !== FIX_TEXT) {
+            /* =========================
+               1️⃣ GIỮ NGUYÊN TEXT BUTTON
+            ========================= */
+            if (btnText) {
                 btnText.textContent = FIX_TEXT;
+
+                const observer = new MutationObserver(() => {
+                    if (btnText.textContent.trim() !== FIX_TEXT) {
+                        btnText.textContent = FIX_TEXT;
+                    }
+                });
+
+                observer.observe(btnText, {
+                    childList: true,
+                    characterData: true,
+                    subtree: true
+                });
             }
+
+            /* =========================
+               2️⃣ LOADING
+            ========================= */
+            function showLoading() {
+                Swal.fire({
+                    title: "⏳ Đang gửi...",
+                    text: "Vui lòng chờ trong giây lát",
+                    allowOutsideClick: false,
+                    allowEscapeKey: false,
+                    didOpen: () => Swal.showLoading()
+                });
+            }
+
+            function closeLoading() {
+                if (Swal.isVisible()) Swal.close();
+            }
+
+            /* =========================
+               3️⃣ SUBMIT FORM (CHẶN LADIPAGE)
+            ========================= */
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+                e.stopImmediatePropagation();
+
+                const fullName = form.querySelector('input[name="name"]')?.value.trim();
+                const message = form.querySelector('textarea[name="message"]')?.value.trim();
+                const attend = form.querySelector('select[name="form_item7"]')?.value.trim();   // đúng name
+                const relation = form.querySelector('select[name="form_item9"]')?.value.trim();  // đúng name
+
+                if (!fullName || !attend) {
+                    Swal.fire(
+                        "⚠️ Thiếu thông tin",
+                        "Vui lòng nhập Họ tên và chọn Tham dự",
+                        "warning"
+                    );
+                    return;
+                }
+
+                showLoading();
+
+                const formData = new FormData();
+                formData.append("full_name", fullName);
+                formData.append("message", message || "");
+                formData.append("attend", attend);
+                formData.append("relation", relation || "");
+
+                fetch(scriptURL, {
+                    method: "POST",
+                    body: formData
+                })
+                    .then(r => r.json())
+                    .then(res => {
+                        closeLoading();
+
+                        if (res.status === "success") {
+                            Swal.fire({
+                                icon: "success",
+                                title: "🎉 Gửi thành công!",
+                                timer: 2000,
+                                showConfirmButton: false
+                            });
+                            form.reset();
+                        } else {
+                            Swal.fire("❌ Lỗi", res.message || "Gửi thất bại", "error");
+                        }
+                    })
+                    .catch(err => {
+                        console.error(err);
+                        closeLoading();
+                        Swal.fire("❌ Lỗi kết nối", "Không gửi được dữ liệu", "error");
+                    });
+            }, true);
         });
-
-        observer.observe(btnText, {
-            childList: true,
-            characterData: true,
-            subtree: true
-        });
-    }
-
-    /* =========================
-       2️⃣ LOADING
-    ========================= */
-    function showLoading() {
-        Swal.fire({
-            title: "⏳ Đang gửi...",
-            text: "Vui lòng chờ trong giây lát",
-            allowOutsideClick: false,
-            allowEscapeKey: false,
-            didOpen: () => Swal.showLoading()
-        });
-    }
-
-    function closeLoading() {
-        if (Swal.isVisible()) Swal.close();
-    }
-
-    /* =========================
-       3️⃣ SUBMIT FORM (CHẶN LADIPAGE)
-    ========================= */
-    form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    e.stopImmediatePropagation();
-
-    const fullName = form.querySelector('input[name="name"]')?.value.trim();
-    const message  = form.querySelector('textarea[name="message"]')?.value.trim();
-    const attend   = form.querySelector('select[name="form_item7"]')?.value.trim();   // đúng name
-    const relation = form.querySelector('select[name="form_item9"]')?.value.trim();  // đúng name
-
-    if (!fullName || !attend) {
-        Swal.fire(
-            "⚠️ Thiếu thông tin",
-            "Vui lòng nhập Họ tên và chọn Tham dự",
-            "warning"
-        );
-        return;
-    }
-
-    showLoading();
-
-    const formData = new FormData();
-    formData.append("full_name", fullName);
-    formData.append("message", message || "");
-    formData.append("attend", attend);
-    formData.append("relation", relation || "");
-
-    fetch(scriptURL, {
-        method: "POST",
-        body: formData
-    })
-    .then(r => r.json())
-    .then(res => {
-        closeLoading();
-
-        if (res.status === "success") {
-            Swal.fire({
-                icon: "success",
-                title: "🎉 Gửi thành công!",
-                timer: 2000,
-                showConfirmButton: false
-            });
-            form.reset();
-        } else {
-            Swal.fire("❌ Lỗi", res.message || "Gửi thất bại", "error");
-        }
-    })
-    .catch(err => {
-        console.error(err);
-        closeLoading();
-        Swal.fire("❌ Lỗi kết nối", "Không gửi được dữ liệu", "error");
-    });
-}, true);
-});
-</script>
+    </script>
 
 
 
